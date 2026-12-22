@@ -1,6 +1,13 @@
-# Hello, I'm a Senior Software Engineer 👋
+👋 Hi, I'm Shareena KE
+<h3 align="center">Senior Full Stack Developer | AI Application Engineer</h3>
 
-### .NET Full Stack Developer | Microservices | Azure | AI Engineering
+<p align="center">
+  <b>.NET | Python | FastAPI | React | Angular | Generative AI | RAG | Agentic AI</b>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Scalable+Enterprise+Applications;Exploring+Agentic+AI+%26+RAG;Turning+Ideas+Into+Intelligent+Applications" />
+</p>
 
 I'm a software engineer with 8+ years of experience designing and developing enterprise applications, REST APIs, microservices and scalable software solutions.
 
