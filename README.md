@@ -13,31 +13,10 @@ I'm a software engineer with 8+ years of experience designing and developing ent
 
 My technical interests include cloud-native architecture, AI-powered applications and modern software engineering practices.
 
-### 🛠️ Technology Stack
-
-**Backend**
-- C#, ASP.NET Core, .NET Web API
-- Entity Framework Core
-- Microservices Architecture
-
-**Frontend**
-- Angular, React
-- TypeScript, JavaScript
-
-**Database**
-- SQL Server
-- Redis
-
-**Cloud & DevOps**
-- Microsoft Azure
-- Azure DevOps
-- CI/CD, Docker
-
-**AI Engineering**
-- Python
-- Generative AI and LLMs
-- Retrieval-Augmented Generation (RAG)
-- AI Agents
+🛠️ Technology Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,fastapi,angular,react,typescript,javascript,azure,aws,postgres,mysql,redis,docker,git,github" />
+</p>
 
 ### 🚀 Currently Exploring
 - AI Engineering
