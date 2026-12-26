@@ -33,11 +33,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<div align="center">
 
-<img src="./assets/contribution-breakdown.webp" width="80%" alt="GitHub contribution breakdown"/>
-
-Consistently building, contributing, and collaborating. 🚀
-
-</div>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=110&section=footer" width="100%"/>
