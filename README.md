@@ -18,23 +18,6 @@ My technical interests include cloud-native architecture, AI-powered application
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,fastapi,angular,react,typescript,javascript,azure,aws,postgres,mysql,redis,docker,git,github" />
 </p>
 
-### 🚀 Currently Exploring
-- AI Engineering
-- Azure AI and Azure OpenAI
-- LLM Integration with .NET Applications
-- RAG-based Knowledge Assistants
-- Cloud-Native Solution Architecture
-
-### 📌 Featured Projects
-- E-commerce Microservices Architecture
-- .NET AI Knowledge Assistant
-- Travel Management Platform
-- Azure Cloud Applications
-
-### 📫 Let's Connect
-- LinkedIn: www.linkedin.com/in/shareenake
-- GitHub: Explore my repositories and projects.
-
 
 <!--
 **Shareenake/Shareenake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
